@@ -1,0 +1,206 @@
+.dropdown-menu-green {
+    background-color: #101b34;
+    width:250px;
+    border-radius: 0;
+    border: none;
+    height:100vh;
+}
+
+.dropdown-menu-green .dropdown-item {
+    color: white; 
+}
+
+.dropdown-menu-green .dropdown-item:hover {
+    background-color: #14233d; 
+}
+
+body{
+    background-color: white;
+}
+
+.content{
+    margin-left: 250px;
+    padding: 20px;
+}
+
+.dropdown-header{
+    color: #bec0c8;
+}
+
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px; 
+}
+
+header h1 {
+    flex: 1;                  
+    text-align: center;       
+    margin: 0;                       
+} 
+
+.header{
+    display: flex;
+    gap: 10px;
+    justify-content: flex-start
+}
+
+.header-icons{
+    font-size: 2rem;
+    gap: 10px; 
+}
+
+.header-icons a {
+    color: inherit;
+}
+
+.fa-user:hover{
+    color: lightgray;
+}
+
+.fa-cart-shopping:hover {
+    color: lightgray;
+}
+
+
+.fa-plus{
+    margin-left: 5px;
+    color: darkgreen;
+}
+
+.container{
+    position: relative;
+    top: 30px; 
+}
+
+.btn-size{
+    width: 200px;
+    margin-top: 25px;
+}
+
+.admin-searchbar {
+    padding-top: 25px;
+    display: relative;
+    justify-content: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.customer-searchbar {
+    padding-top: 25px;
+    display: relative;
+    justify-content: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.container{
+    justify-content: center;
+    align-items: center;    
+    width: 1000px;
+    left:100px;
+}
+
+
+.d-flex {
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+  .container-side {
+    margin-top: 20px;
+    width: 40%;
+    margin-right: 20px;
+ }
+  
+
+
+.select-size{
+    width: 250px;
+}
+
+.form-inline {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+ /*Dashboard*/
+.stats-card {
+  border: 3px solid; 
+  border-radius: 10px; 
+  padding: 20px; 
+  box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.1); 
+  margin: 10px 0;
+}
+
+.users-card {
+  border-color: #3498db;
+  background-color: #eaf4fd;
+}
+
+.orders-card {
+  border-color: #e74c3c;
+  background-color: #fcebea; 
+}
+
+.revenue-card {
+  border-color: #2ecc71;
+  background-color: #e8f9eb;
+}
+
+.stats-card .card-title {
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+
+.stats-card .card-text {
+  font-size: 2.5rem;
+}
+
+.custom-navbar {
+  background-color: #1C2F5B; 
+  color: white;     
+}
+
+.custom-navbar .navbar-nav .nav-link {
+  color: white;    
+}
+
+.nav-item :hover{
+    text-decoration: underline white;
+}
+
+.customer-header {
+  padding: 40px;
+  text-align: center;
+  background: #101B34;
+  color: white;
+  font-size: 30px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.title h1 {         
+    flex: 1;                  
+    text-align: center;       
+    margin: 0;                            
+} 
+
+@media (max-width: 1024px) {
+    .container{
+        max-width: 50vh;
+    }
+    .content{
+        margin-left:0;
+    }
+    .admin-searchbar{
+        margin-left:250px
+    }
+}
+
+
+
+
+
